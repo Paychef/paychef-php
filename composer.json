@@ -1,0 +1,46 @@
+{
+    "name": "paychef/paychef",
+    "type": "library",
+    "description": "PayChef PHP SDK - official PHP client library for the PayChef API",
+    "keywords": [
+        "payment",
+        "gateway"
+    ],
+    "license": "MIT",
+    "homepage": "https://www.paychef.com",
+    "authors": [
+        {
+            "name": "PayChef AG",
+            "homepage": "https://www.paychef.com"
+        }
+    ],
+    "autoload": {
+        "psr-0": {
+            "PayChef": "lib/"
+        }
+    },
+    "require": {
+        "php": "^8.0",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "guzzlehttp/guzzle": "^7.0",
+        "pestphp/pest": "^3.8"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse lib/ --level=5",
+        "test": "./vendor/bin/pest ."
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+        
+    }
+}
